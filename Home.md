@@ -1,0 +1,17 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1><span>FinPowerGo – Project Wiki</span></h1><p><span>Welcome to the official documentation wiki for </span><strong><span>FinPowerGo</span></strong><span>, a mobile loan management and financial statement application developed as part of the Mobile Application Development course at the Papua New Guinea University of Technology.</span></p><h2><span>About the Project</span></h2><p><span>FinPowerGo is designed to improve access to loan information and financial records through a mobile application. It aims to provide sales representatives with convenient access to customer and loan information while allowing linked clients to view their loan details and statements.</span></p><p><span>The application is developed using React Native, Expo and Supabase.</span></p><h2><span>Main Objectives</span></h2><ul><li><p><span>Provide mobile access to customer and loan information.</span></p></li><li><p><span>Allow sales representatives to manage their loan portfolios.</span></p></li><li><p><span>Support loan and repayment tracking.</span></p></li><li><p><span>Generate and share digital loan statements.</span></p></li><li><p><span>Improve accessibility and reduce dependence on printed statements.</span></p></li><li><p><span>Provide secure access to financial information.</span></p></li></ul><h2><span>Main Application Modules</span></h2><ol start="1"><li><p><span>Dashboard</span></p></li><li><p><span>Client Management</span></p></li><li><p><span>Loan Management</span></p></li><li><p><span>Reports</span></p></li><li><p><span>Settings and User Profile</span></p></li><li><p><span>Authentication</span></p></li></ol><h2><span>Technology Stack</span></h2>
+Technology | Purpose
+-- | --
+React Native | Mobile application development
+Expo | Development and application builds
+TypeScript | Application programming language
+Expo Router | Navigation
+Supabase | Backend services and database
+PostgreSQL | Database management
+TanStack React Query | Server-state management
+AsyncStorage | Local data persistence
+
+<h2><span>Documentation</span></h2><p><span>Use the pages in this Wiki to explore:</span></p><ul><li><p><span>Project Overview</span></p></li><li><p><span>Features and Modules</span></p></li><li><p><span>System Architecture</span></p></li><li><p><span>Database Design</span></p></li><li><p><span>Installation and Setup</span></p></li><li><p><span>API Integration</span></p></li><li><p><span>Security</span></p></li><li><p><span>Testing and Quality Assurance</span></p></li><li><p><span>Development Roadmap</span></p></li><li><p><span>Build and Release</span></p></li><li><p><span>Contributors</span></p></li></ul><h2><span>Project Status</span></h2><p><strong><span>Development status:</span></strong><span> Update this section as implementation and testing progress.</span></p><p><span>This Wiki serves as the central technical documentation space for FinPowerGo and will be updated throughout the development process.</span></p><div><hr></div><p><strong><span>Project:</span></strong><span> FinPowerGo</span><br><strong><span>Course:</span></strong><span> IS323 – Mobile Application Development</span><br><strong><span>Institution:</span></strong><span> Papua New Guinea University of Technology</span><br><strong><span>School:</span></strong><span> School of Business</span></p></body></html><!--EndFragment-->
+</body>
+</html>
